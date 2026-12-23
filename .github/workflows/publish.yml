@@ -10,9 +10,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unpack site content
         run: |
-          unzip -q -o site.zip -d /tmp/out
+          z=$(ls *.zip | head -1)
+          echo "using $z"
+          unzip -q -o "$z" -d /tmp/out
           cp -a /tmp/out/. ./
-          rm -f site.zip
+          rm -f *.zip
       - name: Commit content
         run: |
           git config user.name "publish-bot"
