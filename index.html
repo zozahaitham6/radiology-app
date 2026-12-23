@@ -386,6 +386,8 @@ var POINTS = {
 function pointsHTML(chId, i){
   var rows = POINTS[chId + "|" + i];
   if (!rows || !rows.length) return "";
+  var SKIP = {"وضعية المريض":1,"الشعاع المركزي CR":1,"المسافة SID":1,"معايير الجودة":1,"الأخطاء الشائعة":1};
+  rows = rows.filter(function(r){ return !SKIP[r[0]]; });
   var body = rows.map(function(r){
     if (r[0].indexOf("##") === 0) return '<div class="ptsec">' + r[0].slice(2) + '</div>';
     return '<div class="pt"><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>';
