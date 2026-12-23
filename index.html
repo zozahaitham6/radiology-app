@@ -297,7 +297,20 @@ function picHTML(chapter, proj){
 var XRAY = {
   "hand|0": ["xray/hand-pa.jpg","اليد — خلفي أمامي (PA)"],
   "hand|1": ["xray/hand-pa-obl.jpg","اليد — مائلة (Oblique)"],
-  "hand|2": ["xray/hand-lat.jpg","اليد — جانبية (Lateral)"]
+  "hand|2": ["xray/hand-lat.jpg","اليد — جانبية (Lateral)"],
+  "wrist|0": ["xray/wrist-pa.jpg","الرسغ — خلفي أمامي (PA)"],
+  "forearm|0": ["xray/forearm-ap.jpg","الساعد — أمامي خلفي (AP)"],
+  "forearm|1": ["xray/forearm-lat.jpg","الساعد — جانبي (Lateral)"],
+  "elbow|0": ["xray/elbow-ap.jpg","الكوع — أمامي خلفي (AP)"],
+  "elbow|1": ["xray/elbow-lat.jpg","الكوع — جانبي (Lateral)"],
+  "shoulder|0": ["xray/shoulder-ap.jpg","الكتف — أمامي خلفي (AP)"],
+  "shoulder|1": ["xray/shoulder-grashey.jpg","الكتف — جراشي (Grashey)"],
+  "shoulder|2": ["xray/shoulder-y.jpg","الكتف — حرف Y (Scapular Y)"],
+  "foot-toes|3": ["xray/calcaneus-axial.jpg","عظمة الكعب — محوري (Axial)"],
+  "ankle|0": ["xray/ankle-ap.jpg","الكاحل — أمامي خلفي (AP)"],
+  "ankle|1": ["xray/ankle-mortise.jpg","الكاحل — فتحة الكاحل (Mortise)"],
+  "ankle|2": ["xray/ankle-lat.jpg","الكاحل — جانبي (Lateral)"],
+  "hip|1": ["xray/hip-frog-leg.jpg","مفصل الحوض — وضعية الضفدعة"]
 };
 function xrayHTML(chId, i){
   var x = XRAY[chId + "|" + i];
