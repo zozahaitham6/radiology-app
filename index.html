@@ -101,7 +101,9 @@ footer .credits span{background:var(--card);border-color:var(--line)}
 footer .credits b{color:var(--cyan)}
 .hidden{display:none!important}
 @media (max-width:520px){
-  .topIn{padding:16px 14px}.top img{width:84px;height:104px}
+  .topIn{padding:16px 14px;flex-direction:column-reverse;align-items:flex-start;gap:12px}
+  .top img{width:84px;height:104px}
+  .top h1{font-size:7.7vw}
   .projBtn .pic{width:104px;height:84px}
   .projBtn .go{display:none}
   .facts{grid-template-columns:1fr}

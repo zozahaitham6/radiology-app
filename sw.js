@@ -1,4 +1,4 @@
-const CACHE = "radiology-v23";
+const CACHE = "radiology-v24";
 const SHELL = ["./", "fonts/cairo_v31_SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS8p4_RHH1.woff2", "fonts/cairo_v31_SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS8p4_RA.woff2", "fonts/cairo_v31_SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS8p4_RHH1.woff2", "fonts/ibmplexsansarabic_v15_Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys43PW5fslBEg0.woff2", "fonts/ibmplexsansarabic_v15_Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys93PW5fslB.woff2", "fonts/ibmplexsansarabic_v15_Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOG-eCRXMRrKATtYV0.woff2", "fonts/ibmplexsansarabic_v15_Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOG-eCUXMRrKATt.woff2", "fonts/ibmplexsansarabic_v15_Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CRXMRrKATtYV0.woff2", "fonts/ibmplexsansarabic_v15_Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CUXMRrKATt.woff2", "fonts/ibmplexsansarabic_v15_Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCRXMRrKATtYV0.woff2", "fonts/ibmplexsansarabic_v15_Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCUXMRrKATt.woff2", "./fonts/fonts.css", "./manifest.webmanifest"];
 self.addEventListener("install", (e) => {
   e.waitUntil(
